@@ -1,0 +1,5 @@
+2025-12-23 10:00:01 SBC auth failed for user alice
+2025-12-23 10:00:05 SoftX REGISTER received from 10.10.10.10
+2025-12-23 10:00:09 SBC SIP 503 Service Unavailable upstream
+2025-12-23 10:00:12 UMG timeout waiting for response
+2025-12-23 10:00:15 MTG retransmission detected on link
